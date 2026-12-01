@@ -16,7 +16,26 @@ A modern and user-friendly Dental Clinic Management System designed to simplify 
 It provides a clean interface for receptionists, doctors, admin users, x-ray assistants, and suppliers to manage daily tasks with ease.
 
 ---
+## 👩‍💻 My Contribution
 
+**Role:** X-Ray Lab Assistant Module Developer  
+**Project Type:** Academic Group Project – SLIIT
+
+As a member of the SmileCare development team, I was responsible for developing the X-Ray Lab Assistant module.
+
+### Key Responsibilities
+
+- X-Ray Lab Assistant module development.
+- X-ray report uploading and management.
+- Collaboration with team members.
+
+### Original Repository
+
+This repository is a fork of the original academic group project.
+
+[View Original Repository](https://github.com/Vishwa633/dental-management-system)
+
+---
 ## 🚀 Features
 
 ### 👥 **User Roles**
